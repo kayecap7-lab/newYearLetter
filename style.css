@@ -1,0 +1,128 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #E5EBDD;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    background-color: #F6F4EA;
+    width: 100%;
+    max-width: 500px;
+
+    min-height: 550px;
+    padding: 45px 30px;
+
+    border-radius: 20px;
+
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(41, 75, 56, 0.10);
+}
+
+/* TEXT ELEMENTS */
+
+.date {
+    color: #789477;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+.flower {
+    color: #789477;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #294B38;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #527A62;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.intro {
+    color: #71816D;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* BUTTON */
+
+button {
+    background-color: #42664C;
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+
+    padding: 14px 28px;
+
+    font-size: 14px;
+    font-family: inherit;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #294B38;
+    transform: translateY(-3px);
+}
+
+/* LETTER */
+
+#letter {
+    margin-top: 35px;
+    padding: 25px;
+
+    background-color: #E5EBDD;
+    border-radius: 15px;
+
+    text-align: left;
+    color: #294B38;
+    line-height: 1.8;
+}
+
+#letter h2 {
+    margin-bottom: 18px;
+}
+
+#letter p {
+    margin-bottom: 18px;
+}
+
+.signature {
+    color: #527A62;
+    font-style: italic;
+}
+
+/* FOOTER */
+
+.footer {
+    color: #789477;
+    font-size: 11px;
+    margin-top: 40px;
+}
